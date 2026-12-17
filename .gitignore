@@ -3,6 +3,7 @@
 
 # Tracked project content
 !/.gitignore
+!/README.md
 !/auction-auth/
 !/auction-auth/**
 !/public_html/
