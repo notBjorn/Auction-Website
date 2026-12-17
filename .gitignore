@@ -1,7 +1,7 @@
-# --- Global default: ignore everything ---
+# Repository policy: ignore everything unless explicitly included below.
 *
 
-# --- Whitelist the project directories (track them) ---
+# Tracked project content
 !/.gitignore
 !/auction-auth/
 !/auction-auth/**
@@ -9,20 +9,29 @@
 !/public_html/**
 !/requirements.txt
 
-# --- Ignore typical noise INSIDE those dirs ---
+# Python environments and generated Python files
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
+
+# Operating-system and editor metadata
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Local dependencies and generated output
 node_modules/
-*.env
+.env
 .env.*
+*.env
 *.log
 dist/
 build/
+
+# Archives, editor backups, and temporary files
 *.zip
 *.tar
 *.tar.gz
